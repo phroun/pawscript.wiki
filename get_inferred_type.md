@@ -1,0 +1,1 @@
+This returns a string containing the name of the inferred type of the value given as an argument.
