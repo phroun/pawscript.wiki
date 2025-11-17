@@ -50,4 +50,4 @@ a else b
 
 -----
 
-See Also: [Inverting Operator]
+See Also: [[Inverting Operator]]
