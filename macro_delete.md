@@ -1,0 +1,1 @@
+Deletes the user-defined macro whose name matches the given argument.
