@@ -1,11 +1,12 @@
-They are defined as follows:
+The macro command is used to define a macro, as follows:
+
 ```pawscript
 macro greet(
    echo "Hello, $1."
 )
 ```
 
-This is actually invoking a command named "macro" using a combination of [[Syntactic Sugar]] and a [[Block]]-type argument.
+This looks different than the typical command syntax, but it is actually invoking a regular command named "macro" using a combination of [[Syntactic Sugar]] and a [[Block]]-type argument.
 
 The way to write this without the sugar is:
 
