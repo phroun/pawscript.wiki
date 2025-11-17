@@ -1,0 +1,27 @@
+# Documentation Index
+
+### Syntax
+
+[[Comments]]
+
+[[Chaining Operators]]
+
+[[Commands]]
+
+[[Macros]]
+
+### Types
+
+[[Primitive Types]]
+
+[[Lists]]
+
+### Builtin Commands
+
+[[Core Commands]]
+
+[[Math Commands]]
+
+[[String and List Commands]]
+
+[[System Commands]]
