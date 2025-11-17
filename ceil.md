@@ -1,0 +1,1 @@
+Converts a float to an int, rounding up (towards positive infinity.)
