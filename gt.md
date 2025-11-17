@@ -1,1 +1,1 @@
-Returns true and [[Success Status]] if second argument is greater than first argument.
+Returns true and [[Success Status]] if each argument is greater than or equal to the preceding argument.
