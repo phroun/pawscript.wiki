@@ -29,6 +29,10 @@ If newlines and ampersand are present in any combination, the ampersand takes pr
 
 The reserved word `then` can also be used in place of the ampersand.
 
+```pawscript
+a then b
+```
+
 # Dependent on Failure (|) Vertical Bar
 
 A vertical bar (also known as pipe) causes the following command to be skipped if the prior executed command had a [[Successful Status]].
@@ -39,6 +43,10 @@ a | b
 ```
 
 The reserved word `else` can also be used in place of the vertical bar.
+
+```pawscript
+a else b
+```
 
 -----
 
