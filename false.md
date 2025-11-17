@@ -6,4 +6,4 @@ To be effective, it typically needs to be the last command in a sequence so that
 
 ## As a Value
 
-There is also value `false` of type `bool`
+There is also value `false` of type [[bool]].
