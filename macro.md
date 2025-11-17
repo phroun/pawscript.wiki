@@ -17,4 +17,4 @@ It can be written across multiple lines whether or not the sugar is used, but it
 
 -----
 
-See [[Macros]] for additionnal information on macros, including **Argument Substitution**.
+See [[Macros]] for additional information on macros, including **Argument Substitution**.
