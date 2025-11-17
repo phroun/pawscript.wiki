@@ -1,6 +1,6 @@
 #### Macro Management
 
-[[macro]] / [[call]] / [[macro_list]] / [[macro_delete]] / [[macro_clear]]
+[[macro]] / [[call]] / [[macro_list]] / [[get_macro]] / [[macro_delete]] / [[macro_clear]]
 
 #### Status & Formal Results
 
