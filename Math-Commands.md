@@ -1,3 +1,3 @@
-[[add]] / [[sub]] / [[mul]] / [[del]] / [[modulo]]
+[[add]] / [[sub]] / [[mul]] / [[div]] / [[modulo]]
 
 [[min]] / [[max]] / [[floor]] / [[ceil]] / [[abs]]
