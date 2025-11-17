@@ -1,0 +1,43 @@
+# Statement Separator (;) Semicolon or Newline
+
+The simplest chaining operator is semicolon:
+
+```pawscript
+a; b; c
+```
+
+It simply means one command happens after the other.
+
+When commands are on lines by themselves, there is no need for the semicolon:
+
+```pawscript
+a
+b
+c
+```
+
+# Dependent on Success (&) Ampersand
+
+An ampersand causes the following command to be skipped if the previously executed command did not have a [[Successful Status]]
+
+```pawscript
+a & b
+```
+
+If newlines and ampersand are present in any combination, the ampersand takes precedent.
+
+The reserved word `then` can also be used in place of the ampersand.
+
+# Dependent on Failure (|) Vertical Bar
+
+A vertical bar (also known as pipe) causes the following command to be skipped if the previously executed command had a [[Successful Status]]
+
+```pawscript
+a | b
+```
+
+The reserved word `else` can also be used in place of the vertical bar.
+
+-----
+
+See Also: [Inverting Operator]
