@@ -16,3 +16,8 @@ Inside of the Macro's block, argument substitution occurs as foloows:
 | $2 | The second argument |
 | $@ | A block containing the arguments |
 
+-----
+
+#### Macro Management
+
+[[macro]] / [[call]] / [[macro_list]] / [[get_macro]] / [[macro_delete]] / [[macro_clear]]
