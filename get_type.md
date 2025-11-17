@@ -1,0 +1,1 @@
+This returns a string describing the type of a stored variable whose variable name is given as the argument.
