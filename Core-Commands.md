@@ -4,7 +4,7 @@
 
 #### Status & Formal Results
 
-[[get_result]] / [[set_result]] / [[false]] / [[true]] / [[ret]]
+[[get_result]] / [[set_result]] / [[false]] / [[true]] / [[ret]] / [[if]]
 
 #### Loop
 
