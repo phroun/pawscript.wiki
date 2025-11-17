@@ -2,8 +2,12 @@
 #!/usr/bin/env paw
 # The line above this counts as a comment, but it is used by shells to know
 # which program to use to launch the script.
+
+
 # Anything after an "untouched" hash mark is considered a comment.
 # Untouched means it isn't part of another identifier like #hashtag or thing#2
+
+set tag, #hashtag   # That hashtag is not a comment.
 
 #( There are also multi-line comments
    which can be safely nested.
