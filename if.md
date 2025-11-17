@@ -1,0 +1,1 @@
+The `if` command evaluates its argument's value for [[truthiness]] sets [[Success Status]] for true and [[Failure Status]] for false values.
