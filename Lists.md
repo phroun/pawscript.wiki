@@ -3,3 +3,5 @@ A list is a fast and efficient structure for holding an arbitrary number of data
 Lists are immutable.
 
 See the [[list]] command to learn how to construct a list.
+
+See [[List Commands]] to learn how to work with lists.
