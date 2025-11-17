@@ -4,4 +4,4 @@ Lists are immutable.
 
 See the [[list]] command to learn how to construct a list.
 
-See [[List Commands]] to learn how to work with lists.
+See [[String and List Commands]] to learn how to work with lists.
