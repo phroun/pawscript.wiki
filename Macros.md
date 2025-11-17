@@ -1,4 +1,4 @@
-# About Macros
+# Invoking Macros
 
 A macro is just a user-defined command.
 
