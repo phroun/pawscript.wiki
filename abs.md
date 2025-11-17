@@ -1,0 +1,1 @@
+Absolute value.  Changes a negative number to its positive counterpart.
