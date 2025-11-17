@@ -1,0 +1,1 @@
+Retrieves the block associated with a user defined macro.
