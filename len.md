@@ -1,0 +1,1 @@
+If the argument is a string or list, the length of the string or list will be returned.
