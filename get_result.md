@@ -1,0 +1,1 @@
+This gets the current value of the formal result that will be returned at the completion of the currently executing macro.
