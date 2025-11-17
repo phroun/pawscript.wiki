@@ -1,0 +1,1 @@
+Returns [[Success Status]] and true value if all arguments are equal, otherwise [[Failure Status]] and false value.
