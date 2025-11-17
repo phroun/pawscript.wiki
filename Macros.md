@@ -1,3 +1,5 @@
+# About Macros
+
 A macro is just a user-defined command.
 
 See the [[macro]] command for information on how macros are defined.
