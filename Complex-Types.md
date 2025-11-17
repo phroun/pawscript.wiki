@@ -1,5 +1,5 @@
 | Type Name | Example Values |
 | ---- | ---- |
-| list | (apple, banana, cherry) |
+| list | See [[Lists]] |
 
 See also: [[Primitive Types]]
