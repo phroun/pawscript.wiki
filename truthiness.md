@@ -3,6 +3,7 @@
 | undefined |          | undefined    |
 | nil  |               | nil          |
 | bool | true          | false        |
+| symbol | any         |              |
 | int  | any non-zero  | 0            |
 | float | any non-zero | 0.0          |
 | string | any non-falsy | "" "0" "false" |
