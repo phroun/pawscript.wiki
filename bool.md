@@ -1,1 +1,1 @@
-A [[Primitive Types|Primitive Type]] that can hold the value of [[true]] or [[false]].
+A [[Primitive Type|Primitive Types]] that can hold the value of [[true]] or [[false]].
