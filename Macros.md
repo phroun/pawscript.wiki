@@ -1,6 +1,6 @@
 # Macros Defined
 
-A macro is just a user-defined command, formed by attaching a [[Block]] to a command name.
+A macro is just a user-defined command, formed by attaching a [[block]] to a command name.
 
 See the [[macro]] command for information on how macros are defined.
 
