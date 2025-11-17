@@ -18,7 +18,8 @@ c
 
 # Dependent on Success (&) Ampersand
 
-An ampersand causes the following command to be skipped if the previously executed command did not have a [[Successful Status]]
+An ampersand causes the following command to be **skipped** if the prior executed command had a [[Failure Status]].
+In other words, the following command happens only after a [[Success Status]].
 
 ```pawscript
 a & b
@@ -30,7 +31,8 @@ The reserved word `then` can also be used in place of the ampersand.
 
 # Dependent on Failure (|) Vertical Bar
 
-A vertical bar (also known as pipe) causes the following command to be skipped if the previously executed command had a [[Successful Status]]
+A vertical bar (also known as pipe) causes the following command to be skipped if the prior executed command had a [[Successful Status]].
+In other words, the following command hapens only after a [[Failure Status]].
 
 ```pawscript
 a | b
