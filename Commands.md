@@ -1,3 +1,5 @@
+# Commands and Arguments
+
 A command consists of a command name, optionally followed by one or more comma separated arguments.
 
 ```pawscript
