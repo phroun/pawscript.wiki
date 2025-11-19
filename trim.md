@@ -1,4 +1,4 @@
-# [[#strlist]]: trim
+# [[strlist]]: trim
 
 ### If the argument is a string:
 
