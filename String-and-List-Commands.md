@@ -10,7 +10,7 @@
 
 [[trim]] / [[trim_start]] / [[trim_end]]
 
-[[contains]] / [[starts_with]] / [[ends_with]] // [[get_index]]
+[[contains]] / [[starts_with]] / [[ends_with]] / [[get_index]]
 
 [[replace]]
 
