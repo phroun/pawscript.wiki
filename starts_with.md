@@ -1,4 +1,4 @@
-# [[strlist]]: contains
+# [[strlist]]: starts_with
 
 Check to see if the second argument (prefix) is at the start of the first argument (subject)
 
