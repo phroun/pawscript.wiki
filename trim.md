@@ -8,3 +8,7 @@ Whitespace includes spaces, tabs, carriage returns, linefeeds, vertical tabs, an
 ### If the argument is a list:
 
 Trim returns a new list, the same as the argument but with all nil elements removed from the beginning and end of the list.
+
+-----
+
+See also: [[trim_start]], [[trim_end]]
