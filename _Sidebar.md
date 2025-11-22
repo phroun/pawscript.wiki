@@ -6,6 +6,8 @@
 
 [[Chaining Operators]]
 
+[[Storage Operators]]
+
 [[Commands]]
 
 [[Macros]]
