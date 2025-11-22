@@ -9,7 +9,7 @@
 # Anything after an "untouched" hash mark is considered a comment.
 # Untouched means it isn't part of another identifier like #hashtag or thing#2
 
-set tag, #hashtag   # That hashtag is not a comment.
+tag: #hashtag   # That hashtag is not a comment.
 ```
 # Block Comments
 
