@@ -14,10 +14,6 @@
 
 [[get_inferred_type]] / [[get_type]]
 
-#### Variables
-
-[[get]] / [[set]]
-
 #### Comparison
 
 [[eq]] / [[gt]] / [[lt]] / [[gte]] / [[lte]]
