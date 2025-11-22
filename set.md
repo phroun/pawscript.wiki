@@ -1,1 +1,0 @@
-Sets the variable specified by the name in the first argument to the value given in the second argument.
