@@ -1,3 +1,11 @@
-#### Variables
+# Store (:)
 
-[[get]] / [[set]]
+```
+x: 3
+```
+
+# Retrieve (~)
+
+```
+print ~x
+```
