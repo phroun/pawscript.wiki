@@ -14,7 +14,7 @@ Inside of the Macro's block, argument substitution occurs as foloows:
 | $* | The complete set of comma separated arguments, including quotes or parenthesis as applicable. |
 | $1 | The first argument |
 | $2 | The second argument |
-| $@ | A block containing the arguments |
+| $@ | A list containing the arguments |
 
 -----
 
