@@ -1,1 +1,0 @@
-Returns the value of the variable specified by the first argument.
