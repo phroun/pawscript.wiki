@@ -2,7 +2,7 @@
 
 [[argc]] / [[argv]]
 
-[[len]] / [[slice]] / [[concat]]
+[[len]] / [[slice]] / [[concat]] / [[sort]]
 
 [[append]] / [[prepend]]
 
