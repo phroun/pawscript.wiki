@@ -9,3 +9,6 @@ x: 3
 ```
 print ~x
 ```
+
+----
+See also: [[Unpacking]]
