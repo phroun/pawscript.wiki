@@ -1,4 +1,4 @@
-![/images/path/to/image.ext|PawScript Logo, kitten says pause]
+![PawScript Logo, kitten says pause](images/PawScript-Logo-Black.jpg)
 
 Welcome to the pawscript wiki!
 
