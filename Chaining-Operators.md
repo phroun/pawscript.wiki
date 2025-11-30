@@ -66,7 +66,7 @@ a else b
 
 > The Short Chain Operator takes the [[Formal Result]] of the preceding command and makes it the first positional argument of the following command.
 
-```ada
+```pov
 add 5, ~x ~> mul 2
 ```
 
