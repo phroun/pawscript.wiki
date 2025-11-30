@@ -1,8 +1,8 @@
 ### PawScript Language Manual
 
-# Sequence Chaining Operators
+# Chaining Operators
 
-> Sequence Chaining Operators are divisions between multiple statements that can impact whether or not the next statement runs, based upon the [[Success Status]] of the previous statement.
+## Unconditional Sequence
 
 ## Statement Separator — (;) Semicolon or Newline
 
@@ -24,7 +24,11 @@ b
 c
 ```
 
-## Dependent on Success — (&) Ampersand
+## Success Chaining Operators
+
+> Success Chaining Operators are divisions between multiple statements that determine whether the next statement runs based upon the [[Success Status]] of the previous statement.
+
+### Dependent on Success — (&) Ampersand
 
 > An ampersand causes the following statement to be **skipped** if the prior executed statement had a [[Failure Status]].
 In other words, the following statement happens only after a [[Success Status]].
@@ -41,7 +45,7 @@ The reserved word `then` can also be used in place of the ampersand.
 a then b
 ```
 
-## Dependent on Failure — (|) Vertical Bar
+### Dependent on Failure — (|) Vertical Bar
 
 > A vertical bar (also known as pipe) causes the following statement to be skipped if the prior executed statement had a [[Success Status]].
 In other words, the following statement happens only after a [[Failure Status]].
@@ -56,6 +60,19 @@ The reserved word `else` can also be used in place of the vertical bar.
 a else b
 ```
 
------
+## Result Chaining Operators
 
+### Into Next Argument — (~>) Short Chain
+
+> The Short Chain Operator takes the [[Formal Result]] of the preceding command and makes it the first positional argument of the following command.
+
+```ada
+add 5, ~x ~> mul 2
+```
+
+### Into Final Argument — (~~>) Long Chain
+
+> The Long Chain Operator takes the [[Formal Result]] of the preceding command and makes it the final positional argument of the next command.
+
+-----
 See Also: [[Inverting Operator]]
