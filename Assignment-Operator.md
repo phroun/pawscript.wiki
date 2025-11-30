@@ -1,6 +1,8 @@
 ### PawScript Language Manual
 
-# Assignment Operator (:)
+# Assignment Operators
+
+## Assignment Operator (:)
 
 At the [[Statement|Statements]] position, the **Assignment Operator** causes an [[Assignment]] operation to occur.
 
