@@ -39,7 +39,7 @@ a & b     # "b" only happens if operation "a" succeeded
 
 If [[newline]]s and [[ampersand]] are present in any combination, the ampersand takes precedent.
 
-The reserved word `[[then]]` can also be used in place of the ampersand.
+The reserved word [[`then`]] can also be used in place of the ampersand.
 
 ```ada
 a then b
@@ -54,7 +54,7 @@ In other words, the following statement happens only after a [[Failure Status]].
 a | b     # "b" only happens if operation "a" failed
 ```
 
-The reserved word `[[else]]` can also be used in place of the vertical bar.
+The reserved word [[`else`]] can also be used in place of the vertical bar.
 
 ```ada
 a else b
