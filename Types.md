@@ -11,6 +11,7 @@
 
 # Maybe Stored Types
 
+| Type | Example Values |
 | ---- | ---- |
 | [[symbol (type)]] | red, orange, name |
 | [[string (type)]] | "Alice", "curiouser, and curiouser" |
