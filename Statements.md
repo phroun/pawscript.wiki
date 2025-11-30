@@ -31,6 +31,10 @@
 
 ## Chaining Operator Illusions
 
+> Beware of illusions, the following may appear at a glance to be one complex statement, but are actually not:
+
 | Example | Reality | Reason |
+|---------|---------|--------|
 | if {eq ~x, 0} then echo "Zero" | Two Statements | then is normalized to "&" |
-| x: {add 1, 4} => y | Two Statements | The "=>" operator here is shorthand for:  y: {get_result} |
+| x: {add 1, 4} => y | Two Statements | The "=>" operator here is shorthand for—  x: {add 1, 4};  y: {get_result} |
+| {add 1, 4} ~> mul 5 | Two statements | The "~>" operator here is shorthand for—  add 1, 4;  mul {get_result}, 5 |
