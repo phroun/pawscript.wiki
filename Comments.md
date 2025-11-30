@@ -4,7 +4,7 @@
 
 ## Block Comments
 
-```pawscript
+```pov
 #( PawScript supports multi-line comments
    which can be safely nested.
 
