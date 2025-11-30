@@ -14,7 +14,7 @@
 
 ### Types
 
-[[Primitive Types]]
+[[Types]]
 
 [[Lists]]
 
