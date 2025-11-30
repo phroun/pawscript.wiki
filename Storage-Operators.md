@@ -1,15 +1,47 @@
+### PawScript Language Manual
+# Storage Operators
+
 # Store (:)
+
+> At the statement position, store does an [[Assignment]], and in an argument position, it creates a [[Named Argument|Named Arguments]].
 
 ```
 x: 3
 ```
-See [[Assignment]] or [[Named Arguments]]
+-----
+See also: [[Unpacking]]
+-----
 
 # Retrieve (~)
 
 ```
 print ~x
 ```
-
 ----
-See also: [[Unpacking]]
+See also: [[String Interpolation]]
+----
+
+# Existence (?)
+
+```
+if ?x then "It exists!"
+```
+----
+See also: [[String Interpolation]]
+----
+
+# Indexed Accessor (space)
+
+> Space only qualifies as the indexed accessor when it follows a [[list (type)]] or [[structarray (type)]] value.  For its meaning in other situations, see [[Unit Combination]].
+
+```
+print ~myArr 3
+```
+
+# Named Accessor (.)
+
+> Period only qualifies as the named accessor when it follows a [[list (type)]] or [[struct (type)]].  Space is permitted on either side of the accessor dot.
+
+```
+print ~student.name
+```
