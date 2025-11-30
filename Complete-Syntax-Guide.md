@@ -4,5 +4,5 @@
 4. [[Storage Operators]]
     1. [[Value Operator]]
     2. [[Assignment Operator]]
-       - Unpacking
+       - [[Unpacking]]
     3. [[Accessors]]
