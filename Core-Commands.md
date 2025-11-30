@@ -12,7 +12,7 @@
 
 #### Type System
 
-[[get_inferred_type]] / [[get_type]]
+[[infer]] / [[type]]
 
 #### Comparison
 
