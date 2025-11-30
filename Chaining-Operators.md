@@ -67,7 +67,7 @@ a else b
 > The Short Chain Operator takes the [[Formal Result]] of the preceding command and makes it the first positional argument of the following command.
 
 ```txt
-add 5, ~x ~> mul 2   # Add x 5o 5 then multiply it by 2
+add 5, ~x ~> mul 2   # Add the value of x to 5 then multiply it by 2.
 ```
 
 ### Into Final Argument — (~~>) Long Chain
@@ -75,7 +75,7 @@ add 5, ~x ~> mul 2   # Add x 5o 5 then multiply it by 2
 > The Long Chain Operator takes the [[Formal Result]] of the preceding command and makes it the final positional argument of the next command.
 
 ```txt
-add 5, ~x ~~> sub 100   # Add x 5o 5 then subtract it from 100
+add 5, ~x ~~> sub 100   # Add the value of x 5o 5 then subtract it from 100.
 ```
 
 
