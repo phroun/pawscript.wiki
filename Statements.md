@@ -5,7 +5,7 @@
 
 | Category   | Type                              | Example        |
 |------------|-----------------------------------|----------------|
-| assignment | **Direct [[Assignment]]**             | `name: "Shelly"`   |
+| assignment | **Direct [[Assignment Operator]]**             | `name: "Shelly"`   |
 | invocation | **Direct [[Invocation]]**             | `echo "Her name is", ~name` |
 | implied set_result | **Set Result to Retrieved Value** | `~x`     |
 
