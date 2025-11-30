@@ -5,7 +5,7 @@
 
 ### Commands and Arguments
 
-A command [[statement]] consists of a command name, optionally followed by one or more [[comma]] separated [[arguments]].
+A command [[statement|statements]] consists of a command name, optionally followed by one or more [[comma]] separated [[arguments]].
 
 ```pov
 
