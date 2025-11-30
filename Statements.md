@@ -1,6 +1,8 @@
 ### PawScript Language Manual
 # Statements
 
+## Possible Types of Statements
+
 | Category   | Type                              | Example        |
 |------------|-----------------------------------|----------------|
 | assignment | **Direct Assignment**             | `x: 3`           |
@@ -16,10 +18,19 @@
 | invocation | Anonymous Macro Invocation        | `{macro (echo "Hello")} a1, a2` |
 | invocation | Indirect Anonymous Invocation     | `{~myMacro} a1, a2` |
 
-Technically, brace expressions are processed first, and boil down to their replacement value.  Below, we are using all-caps place-holders to demonstrate this.  These all-caps placeholders aren't actual code, but if you imagine the result of the brace expression being in that position, you can see that once processed, these are fundamentally no different from Direct Assignment, Direct Block Execution, and Direct Macro Invocation:
+## Brace Evaluation Happens First
 
-| Type | Before Brace Evaluation | After Brace Evaluation |
-| assignment | `{~hasName}: 3`  | "NAME_RESULT": 3 |
-| block      | `{~blockValue} a1, a2` | (BLOCK_RESULT) a1, a2
+> Technically, brace expressions are processed first, and simplify down to their replacement value.  Below, we are using all-caps place-holders to demonstrate this.  These all-caps placeholders aren't actual code, but if you imagine the result of the brace expression being in that position, you can see that once processed, these are fundamentally no different from Direct Assignment, Direct Block Execution, and Direct Macro Invocation:
+
+| Type       | Before Brace Evaluation | After Brace Evaluation |
+|------------|-------------------------|------------------------|
+| assignment | `{~hasName}: 3`         | "NAME_RESULT": 3       |
+| block      | `{~blockValue} a1, a2`  | (BLOCK_RESULT) a1, a2  |
 | invocation | `{macro (echo "Hello")} a1, a2` | MACRO_OR_CMD_RESULT a1, a2 |
-| invocation | `{~myMacro} a1, a2` | MACRO_OR_CMD_RESULT a1, a2 |
+| invocation | `{~myMacro} a1, a2`     | MACRO_OR_CMD_RESULT a1, a2 |
+
+## Chaining Operator Illusions
+
+| Example | Reality | Reason |
+| if {eq ~x, 0} then echo "Zero" | Two Statements | then is normalized to "&" |
+| x: {add 1, 4} => y | Two Statements | The "=>" operator here is shorthand for:  y: {get_result} |
