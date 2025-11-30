@@ -2,7 +2,7 @@
 
 # Reserved Word — else
 
-> The reserved word `else` is normalized to the [[vertical bar]] [[chaining operators|chaining operator]].
+> The reserved word `else` is normalized to the [[vertical bar]] [[chaining operator|chaining operators]].
 
 ----
 See also: [[then]], [[if]]
