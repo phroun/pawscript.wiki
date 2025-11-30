@@ -4,7 +4,7 @@
 
 ## Block Comments
 
-```cpp
+```pawscript
 #( PawScript supports multi-line comments
    which can be safely nested.
 
@@ -15,7 +15,6 @@
    )#
 
   This is still within the outer comment.
-
 )#
 
 echo #( they also function as mid-line comments )# "Hello, World!"
