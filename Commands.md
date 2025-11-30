@@ -6,7 +6,7 @@ A command [[statement]] consists of a command name, optionally followed by one o
 
 ```sh
 
-  commandName argument1, argument2, argument3
+  commandName argument1, argument2, argument3  # test
 
 ```
 
