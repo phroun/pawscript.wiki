@@ -1,3 +1,3 @@
-# PawScript Standard Library
-## Comparison Module
+## PawScript Standard Library
+### Comparison Module
 
