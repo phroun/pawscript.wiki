@@ -3,9 +3,16 @@
     2. Line / End-of-Line
     3. Shebang
 2. [[Chaining Operators]]
-    1. Semicolon or Newline
-    2. Ampersand — then
-    3. Vertical Bar — else
+    1. Sequence Chaining:
+       - Semicolon
+       - Newline
+    2. Success Chaining
+       - Ampersand — then — Dependant
+       - Vertical Bar — else — Alternate
+    3. Formal Result Chaining
+       - Short Chain
+       - Long Chain
+       - Chaining Assignment =>
 3. [[Statements]]
 4. [[Storage Operators]]
     1. [[Value Operator]]
