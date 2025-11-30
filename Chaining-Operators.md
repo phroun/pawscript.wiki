@@ -16,7 +16,7 @@ It simply means one command happens after the other.
 
 When commands are on lines by themselves, there is no need for the semicolon:
 
-```pawscript
+```pov
 a
 b
 c
@@ -35,7 +35,7 @@ If newlines and ampersand are present in any combination, the ampersand takes pr
 
 The reserved word `then` can also be used in place of the ampersand.
 
-```pov
+```r
 a then b
 ```
 
@@ -50,7 +50,7 @@ a | b
 
 The reserved word `else` can also be used in place of the vertical bar.
 
-```pov
+```r
 a else b
 ```
 
