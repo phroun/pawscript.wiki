@@ -4,6 +4,10 @@ Welcome to the pawscript wiki!
 
 See the sidebar.
 
+# Syntax
+
+[[Comments]], [[Chaining Operators]]
+
 # Super Commands
 
 [[IMPORT]], [[REMOVE]], [[LIBRARY]], [[MODULE]], [[EXPORT]]
