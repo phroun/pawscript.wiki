@@ -5,11 +5,13 @@
 
 | Category   | Type                              | Example        |
 |------------|-----------------------------------|----------------|
-| assignment | **Direct Assignment**             | `x: 3`           |
-| invocation | **Direct Invocation**             | `echo "Hello", a2` |
+| assignment | **Direct Assignment**             | `name: "Shelly"`   |
+| invocation | **Direct Invocation**             | `echo "Hello", ~name` |
 | implied set_result | **Set Result to Retrieved Value** | `~x`     |
 
 ## Possible Types of Statements - All Forms
+
+> In the table below, a1 and a2 are placeholders for any type of [[argument|arguments]].  Some examples of actual arguments could be a literal number, a "literal sting", a ~varRetrieval, a brace expression, or named: versions of any of these.
 
 | Category   | Type                              | Example        |
 |------------|-----------------------------------|----------------|
