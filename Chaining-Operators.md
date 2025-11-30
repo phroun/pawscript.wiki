@@ -80,6 +80,17 @@ add 5, ~x
 ~~> sub 100     # Add the value of x 5o 5 then subtract it from 100.
 ```
 
+### Chaining Assignment Operator (=>)
+
+> This operator performs an [[Assignment]] to put the previous result into the variable or [[Unpacking]] List that follows:
+
+```
+~studentScores => (name:, class:, score1, score2, score3)
+```
+This is equivalent to the following:
+```
+(name:, class:, score1, score2, score3): {~studentScores}
+```
 
 -----
 See Also: [[Inverting Operator]]
