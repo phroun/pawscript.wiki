@@ -1,5 +1,7 @@
 # Documentation Index
 
+[[Home]]
+
 ### Syntax
 
 [[Complete Syntax Guide]]
