@@ -6,6 +6,7 @@
 Before we describe the Unit Combination rules, we need to define the different types of Units:
 
 | Unit Type | Description |
+|-----------|-------------|
 | None | This is the starting unit, before anything else is encountered |
 | String | Literal like `"Quoted"` or [[string (type)]] Value |
 | Number | Literal like `4.2` or [[int (type)]] or [[float (type)]] Value |
