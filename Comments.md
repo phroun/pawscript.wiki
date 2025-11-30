@@ -5,15 +5,21 @@
 ## Line Comments
 
 ```pawscipt
-#!/usr/bin/env paw
-# The line above this counts as a comment, but it is used by shells to know
-# which program to use to launch the script.
-
 
 # Anything after an "untouched" hash mark is considered a comment.
 # Untouched means it isn't part of another identifier like #hashtag or thing#2
 
 tag: #hashtag   # That hashtag is not a comment.
+```
+
+## Exception for Shebang
+
+If a line starts with "#!" it is also a comment:
+
+```
+#!/usr/bin/env paw
+# The line above this counts as a comment, but it is used by shells to know
+# which program to use to launch the script.
 ```
 
 ## Block Comments
