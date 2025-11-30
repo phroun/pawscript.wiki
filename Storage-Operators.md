@@ -39,6 +39,7 @@ See also: [[String Interpolation]]
 ```
 print ~myArr 3
 ```
+See [[Indexed Accessor]]
 
 ## Named Accessor (.)
 
@@ -47,3 +48,4 @@ print ~myArr 3
 ```
 print ~student.name
 ```
+See [[Named Accessor]]
