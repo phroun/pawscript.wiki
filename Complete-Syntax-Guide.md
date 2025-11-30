@@ -6,12 +6,12 @@
     1. Sequence Chaining:
        - Semicolon
        - Newline
-    2. Success Chaining
+    2. Success Chaining:
        - Ampersand — then — Dependant
        - Vertical Bar — else — Alternate
-    3. Formal Result Chaining
-       - Short Chain
-       - Long Chain
+    3. Formal Result Chaining:
+       - Into Next Argument (~>) [[Short Chain]]
+       - Into Final Argument (~~>) [[Long Chain]]
        - Chaining Assignment =>
 3. [[Statements]]
 4. [[Storage Operators]]
