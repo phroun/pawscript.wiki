@@ -1,7 +1,7 @@
 ### PawScript Language Manual
 # Storage Operators
 
-# Store (:)
+## Store (:)
 
 > At the statement position, store does an [[Assignment]], and in an argument position, it creates a [[Named Argument|Named Arguments]].
 
@@ -12,7 +12,7 @@ x: 3
 See also: [[Unpacking]]
 -----
 
-# Retrieve (~)
+## Retrieve (~)
 
 ```
 print ~x
@@ -21,7 +21,7 @@ print ~x
 See also: [[String Interpolation]]
 ----
 
-# Existence (?)
+## Existence (?)
 
 ```
 if ?x then "It exists!"
@@ -30,7 +30,7 @@ if ?x then "It exists!"
 See also: [[String Interpolation]]
 ----
 
-# Indexed Accessor (space)
+## Indexed Accessor (space)
 
 > Space only qualifies as the indexed accessor when it follows a [[list (type)]] or [[structarray (type)]] value.  For its meaning in other situations, see [[Unit Combination]].
 
@@ -38,7 +38,7 @@ See also: [[String Interpolation]]
 print ~myArr 3
 ```
 
-# Named Accessor (.)
+## Named Accessor (.)
 
 > Period only qualifies as the named accessor when it follows a [[list (type)]] or [[struct (type)]].  Space is permitted on either side of the accessor dot.
 
