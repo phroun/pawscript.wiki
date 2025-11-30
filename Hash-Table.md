@@ -1,5 +1,5 @@
 ### PawScript Language Manual
-# Hash Table
+# Hash Table (Data Structure)
 
 > What other languages refer to by a variety of names (map, dict, dictionary, key-value store, associative array, table, unordered map, or symbol table), PawScript implements within the [[list (type)]].  Any named arguments given to the list constructor become keys in the list's internal unordered map.
 
