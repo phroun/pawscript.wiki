@@ -56,7 +56,7 @@ a | b     # "b" only happens if operation "a" failed
 
 The reserved word [[else]] can also be used in place of the vertical bar.
 
-```rpy
+```ada
 a else b
 ```
 
