@@ -25,12 +25,22 @@ To add [[things|Library Contents]] into the [[Inherited Library]], you can [[inc
 > The `LIBRARY "allow ..."` [[super command]] adds a module (or parts of a module) into the [[Restricted Library]].
 
 ```
-LIBRARY "allow mymodule"
+LIBRARY "allow *"                # Copy all items from all modules into the RL
+LIBRARY "allow mymodule"         # Copy all items from a module into the RL
+LIBRARY "allow mymodule::f1,f2   # Copy one or more items from a module into the RL
+LIBRARY "allow newName=oldName"  # Copy all items from into a different module name in the RL
+LIBRARY "allow new=old::f1,f2"   # Both of the above, at the same time
 ```
+
+You may use these techniques to make more than one copy of the same module or module items
+under different module names, or you can divide up several items from one module across
+two or more different destination modules.
 
 ### LIBRARY "restrict ..."
 
 > The `LIBRARY "restrict ..."` [[super command]] removes a module (or parts of a module) from the [[Restricted Library]].
 ```
-LIBRARY "restrict mymodule"
+LIBRARY "restrict *"               # Empty the Restricted Library
+LIBRARY "restrict mymodule"        # Remove an entire module from the RL by its name in the RL
+LIBRARY "restrict mymodule::f1,f2  # Remove one or more items from an RL module.
 ```
