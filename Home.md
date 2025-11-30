@@ -1,5 +1,9 @@
 Welcome to the pawscript wiki!
 
+# Documentation
+
+See the sidebar.
+
 # Library
 
   [[basicmath::]] [[abs]], [[add]], [[ceil]], [[fdiv]], [[floor]], [[fmodulo]], [[fremainder]], [[idiv]], [[imodulo]],
@@ -50,10 +54,6 @@ Welcome to the pawscript wiki!
   time:: datetime, microtime, msleep
 
   types:: block, bool, float, infer, len, list, number, string, symbol, type
-
-# Documentation
-
-See the sidebar.
 
 # Submit Bug Reports or Feature Requests
 [github.com/phroun/pawscript/issues](https://github.com/phroun/pawscript/issues)
