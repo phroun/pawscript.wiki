@@ -18,7 +18,7 @@ You can turn a command into a value with the [[commandref]] command.  It can the
 
 ## Types of Commands
 
-### Built-Ins
+### Built-In Commands
 
 PawScript comes with around 140 built-in commands divided into 17 [[Library Modules]].
 
