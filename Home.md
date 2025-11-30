@@ -1,3 +1,5 @@
+# PawScript Wiki
+
 <img src="https://github.com/phroun/pawscript/wiki/images/PawScript-Dark.jpg" align="left" width="200" alt="PawScript Logo, kitten says pause" />
 
 **Submit Bug Reports or Feature Requests**
@@ -7,6 +9,8 @@
 **Support the Project**
 
 [ko-fi.com/jeffday](https://ko-fi.com/F2F61JR2B4)
+
+** - - - **
 
 ------
 # Documentation
