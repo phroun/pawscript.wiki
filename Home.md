@@ -6,7 +6,7 @@ See the sidebar.
 
 # Syntax
 
-[[Comments]], [[Chaining Operators]]
+[[Comments]], [[Chaining Operators]], [[Statements]], [[Assignment]], [[Unpacking]]
 
 # Super Commands
 
