@@ -6,7 +6,7 @@ See the sidebar.
 
 # Super Commands
 
-[[LIBRARY]], [[IMPORT]], [[REMOVE]], [[MODULE]], [[EXPORT]]
+[[IMPORT]], [[REMOVE]], [[LIBRARY]], [[MODULE]], [[EXPORT]]
 
 # Library
 
