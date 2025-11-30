@@ -1,3 +1,4 @@
+![PawScript Logo, kitten says pause](/images/PawScript-Dark.jpg)
 Welcome to the pawscript wiki!
 
 # Documentation
