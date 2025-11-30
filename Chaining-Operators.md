@@ -8,7 +8,7 @@
 
 The simplest chaining operator is semicolon:
 
-```js
+```bash
 a; b; c
 ```
 
@@ -27,7 +27,7 @@ c
 An ampersand causes the following command to be **skipped** if the prior executed command had a [[Failure Status]].
 In other words, the following command happens only after a [[Success Status]].
 
-```js
+```bash
 a & b
 ```
 
@@ -44,7 +44,7 @@ a then b
 A vertical bar (also known as pipe) causes the following command to be skipped if the prior executed command had a [[Success Status]].
 In other words, the following command hapens only after a [[Failure Status]].
 
-```js
+```bash
 a | b
 ```
 
