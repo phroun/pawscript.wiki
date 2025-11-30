@@ -41,7 +41,7 @@ a then b
 
 # Dependent on Failure — (|) Vertical Bar
 
-A vertical bar (also known as pipe) causes the following command to be skipped if the prior executed command had a [[Successful Status]].
+A vertical bar (also known as pipe) causes the following command to be skipped if the prior executed command had a [[Success Status]].
 In other words, the following command hapens only after a [[Failure Status]].
 
 ```pov
