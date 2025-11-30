@@ -1,4 +1,4 @@
-# [[strlist]]: get_index
+# [[strlist]]: index
 
 Check to see if the second argument (needle) is found in the first argument (haystack), and returns its index if so, otherwise -1.
 
