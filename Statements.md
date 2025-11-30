@@ -1,7 +1,15 @@
 ### PawScript Language Manual
 # Statements
 
-## Possible Types of Statements
+## Possible Types of Statements - Simplified
+
+| Category   | Type                              | Example        |
+|------------|-----------------------------------|----------------|
+| assignment | **Direct Assignment**             | `x: 3`           |
+| invocation | **Direct Invocation**             | `echo "Hello", a2` |
+| implied set_result | **Set Result to Retrieved Value** | `~x`     |
+
+## Possible Types of Statements - All Forms
 
 | Category   | Type                              | Example        |
 |------------|-----------------------------------|----------------|
