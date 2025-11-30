@@ -11,5 +11,7 @@ IMPORT "module"                  # copy all items from module into namespace
 IMPORT "module::f1,f2,f3"        # copy individual items from module into namespace
 IMPORT "module::f1,n2=f2,n3=f3"  # copy items and give new names to some
 ```
+Once copied, you can call the imported commands or macros directly, without having to use the [[Scope Operator]] (::) each time.
+
 -----
 See also: [[REMOVE]]
