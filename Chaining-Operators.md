@@ -6,6 +6,8 @@
 
 ## Statement Separator — (;) Semicolon or Newline
 
+> The Statement Separator goes between two statements that are intended to be executed sequentially.
+
 The simplest chaining operator is semicolon:
 
 ```bash
@@ -22,9 +24,9 @@ b
 c
 ```
 
-# Dependent on Success — (&) Ampersand
+## Dependent on Success — (&) Ampersand
 
-An ampersand causes the following statement to be **skipped** if the prior executed statement had a [[Failure Status]].
+> An ampersand causes the following statement to be **skipped** if the prior executed statement had a [[Failure Status]].
 In other words, the following statement happens only after a [[Success Status]].
 
 ```bash
@@ -39,9 +41,9 @@ The reserved word `then` can also be used in place of the ampersand.
 a then b
 ```
 
-# Dependent on Failure — (|) Vertical Bar
+## Dependent on Failure — (|) Vertical Bar
 
-A vertical bar (also known as pipe) causes the following statement to be skipped if the prior executed statement had a [[Success Status]].
+> A vertical bar (also known as pipe) causes the following statement to be skipped if the prior executed statement had a [[Success Status]].
 In other words, the following statement happens only after a [[Failure Status]].
 
 ```bash
