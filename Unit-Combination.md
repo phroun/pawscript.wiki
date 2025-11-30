@@ -13,7 +13,7 @@ Before we describe the Unit Combination rules, we need to define the different t
 | Symbol | Literal like `order` or [[symbol (type)]] Value |
 | Number | Literal like `4.2` or [[int (type)]] or [[float (type)]] Value |
 | String | Literal like `"Quoted"` or [[string (type)]] Value |
-| Paren | Literal like `(item)` or [[block (type)]] Value |
+| Block | Literal like `(item)` or [[block (type)]] Value |
 | Complex with Accessor | [[list (type)]], [[struct (type)]], [[structarray (type]]] |
 | Complex Other | [[channel (type)]], [[macro (type)]], etc... |
 
