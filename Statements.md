@@ -17,14 +17,14 @@
 |------------|-----------------------------------|----------------|
 | assignment | **Direct Assignment**             | `x: 3`           |
 | assignment* | Indirect Assignment               | `{~hasName}: 3`  |
-| assignment | **Direct Unpacking Assignment**   | `(x, y): ~listVal` |
-| assignment | Indirect Unpacking Assignment     | `~templateList: ~listVal` |
+| assignment | **Direct [[Unpacking]] Assignment**   | `(x, y): ~listVal` |
+| assignment | Indirect [[Unpacking]] Assignment     | `~templateList: ~listVal` |
 | implied set_result | **Set Result to Retrieved Value** | `~x`     |
 | implied set_result | **Set Result to Retrieved Value with Accessor** | `~x 2` |
 | block      | Direct Block Execution            | `(echo "Hi"; greet "Alice") a1, a2` |
-| block*      | Indirect Block Execution          | `{~blockValue} a1, a2` |
-| invocation | **Direct Command Invocation**     | `echo "Hello", a2` |
-| invocation | **Direct Macro Invocation**       | `greet "Alice", a2` |
+| block*      | Indirect [[Block\|block (type)]] Execution          | `{~blockValue} a1, a2` |
+| invocation | **Direct [[Command\|Commands]] Invocation**     | `echo "Hello", a2` |
+| invocation | **Direct [[Macro\|Macros]] Invocation**       | `greet "Alice", a2` |
 | invocation* | Anonymous Macro Invocation        | `{macro (echo "Hello")} a1, a2` |
 | invocation* | Indirect Anonymous Invocation     | `{~myMacro} a1, a2` |
 
