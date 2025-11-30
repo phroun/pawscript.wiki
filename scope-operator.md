@@ -1,0 +1,24 @@
+### PawScript Language Manual
+# Scope Operator (::)
+
+> The Scope Operator is used to separate a Library Module name from the name of one of its items.  In [[super command]] arguments, the Libary it refers to is determined by the definition of the particular command.  In regular code, it refers to the [[Restricted Library]], but may also be used as a prefix to gain access to the [[Inherited Library]] instead, when they differ.
+
+It is used to [[IMPORT]] specific items:
+```
+IMPORT printers::#lpr
+print #lpr, "Bzzt, bzzt.  Ding."
+```
+
+It is used to summon specific items from the [[Inherited Library]] into the [[Restricted Library]]:
+```
+LIBRARY "allow os::exec"
+~~~
+
+It can also be used to call commands or macros:
+
+```
+io::echo "Hello from the RL version of echo."
+::io::echo "Hello from the Inherited version, if it is different!"
+```
+
+It is currently not supported for object references.  If you want to access a Module's object, you have to [[IMPORT]] it.
