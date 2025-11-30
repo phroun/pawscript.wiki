@@ -20,3 +20,7 @@ EXPORT greet
 ```rpy
 
 include (example), "example.lib.paw"
+IMPORT example
+
+example::greet
+```
