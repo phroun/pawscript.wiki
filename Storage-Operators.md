@@ -3,7 +3,7 @@
 
 ## Store (:)
 
-> At the statement position, store does an [[Assignment]], and in an argument position, it creates a [[Named Argument|Named Arguments]].
+> The [[colon]] is known as the [[Assignment Operator]].  At the statement position, store does an [[Assignment]], and in an argument position, it creates a [[Named Argument|Named Arguments]].
 
 ```
 x: 3
@@ -12,7 +12,9 @@ See also: [[Unpacking]]
 
 
 -----
-## Retrieve (~)
+## Retrieve Value (~)
+
+> This is known as the [[tilde]], [[tilde operator]], or [[Value Operator]].
 
 ```
 print ~x
