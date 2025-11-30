@@ -1,4 +1,8 @@
-# Line Comments
+### PawScript Language Manual
+
+# Comments
+
+## Line Comments
 
 ```pawscipt
 #!/usr/bin/env paw
@@ -11,7 +15,8 @@
 
 tag: #hashtag   # That hashtag is not a comment.
 ```
-# Block Comments
+
+## Block Comments
 
 ```pawscript
 #( There are also multi-line comments
