@@ -7,6 +7,6 @@
 `$${\color{red}Red}$$!eq {get x}, 20  # Will be true if x is NOT equal to 20
 
 !(x | y | z)  # Will be false if either x, or y, or z is true
-```
+`
 
 See also [[Chaining Operators]]
