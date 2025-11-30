@@ -1,6 +1,6 @@
 1. [[Comments]]
-   - Block / Mid-Line
-   - Line / End-of-Line
+    1. Block / Mid-Line
+    2. Line / End-of-Line
 2. [[Chaining Operators]]
 3. [[Statements]]
 4. [[Storage Operators]]
