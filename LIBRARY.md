@@ -15,7 +15,7 @@ LIBRARY "forget *"                   # forget the entire contents of the Inherit
                                      # ... probably not what you want to do!
 ```
 
-To add [[things|Library Contents]] into the [[Inherited Library]], you can [[include]] a [[PawScript Library]], or EXPORT them from a Macro.
+To add [[things|Library Contents]] into the [[Inherited Library]], you can [[include]] a [[PawScript Source Library]], or [[EXPORT]] them from a Macro.
  Doing this makes those items privately available to you.  If you wish to make these items available to child Restricted Environments that you spawn, such as macros or other included modules, you can use `LIBRARY "allow ..."`, described below.
 
 ## Manage the Restricted Library
