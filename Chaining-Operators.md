@@ -16,7 +16,7 @@ a; b; c
 
 It simply means one statement happens after the other.
 
-When statements are on lines by themselves, there is no need for the semicolon:
+When statements are on lines by themselves, there is no need for the semicolon, but they still happen one after another:
 
 ```js
 a
