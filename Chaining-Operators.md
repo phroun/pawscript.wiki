@@ -2,7 +2,7 @@
 
 # Sequence Chaining Operators
 
-> Sequence Chaining Operators are divisions between multiple commands that can impact whether or not the next command runs, based upon the [[Success Status]] of the previous ommand.
+> Sequence Chaining Operators are divisions between multiple statements that can impact whether or not the next statement runs, based upon the [[Success Status]] of the previous statement.
 
 ## Statement Separator — (;) Semicolon or Newline
 
@@ -12,9 +12,9 @@ The simplest chaining operator is semicolon:
 a; b; c
 ```
 
-It simply means one command happens after the other.
+It simply means one statement happens after the other.
 
-When commands are on lines by themselves, there is no need for the semicolon:
+When statements are on lines by themselves, there is no need for the semicolon:
 
 ```js
 a
@@ -24,8 +24,8 @@ c
 
 # Dependent on Success — (&) Ampersand
 
-An ampersand causes the following command to be **skipped** if the prior executed command had a [[Failure Status]].
-In other words, the following command happens only after a [[Success Status]].
+An ampersand causes the following statement to be **skipped** if the prior executed statement had a [[Failure Status]].
+In other words, the following statement happens only after a [[Success Status]].
 
 ```bash
 a & b
@@ -41,8 +41,8 @@ a then b
 
 # Dependent on Failure — (|) Vertical Bar
 
-A vertical bar (also known as pipe) causes the following command to be skipped if the prior executed command had a [[Success Status]].
-In other words, the following command hapens only after a [[Failure Status]].
+A vertical bar (also known as pipe) causes the following statement to be skipped if the prior executed statement had a [[Success Status]].
+In other words, the following statement happens only after a [[Failure Status]].
 
 ```bash
 a | b
