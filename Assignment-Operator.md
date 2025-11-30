@@ -6,4 +6,4 @@ At the [[Statement|Statements]] position, the **Assignment Operator** causes an 
 
 In an [[Argument|Arguments]] position, it creates a [[Named Argument|Named Arguments]].
 
-In an [[Unpacking]] [[Assignment]], it unpacks (and potentially renames) a [[Named Argument]].
+In an [[Unpacking]] [[Assignment]], it unpacks (and potentially renames) a [[Named Argument|Named Argument]].
