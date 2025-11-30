@@ -1,17 +1,22 @@
 # Documentation
+
 <img src="https://github.com/phroun/pawscript/wiki/images/PawScript-Dark.jpg" align="right" width="200" style="float: right;" alt="PawScript Logo, kitten says pause" />
 
-See the sidebar.
+## Submit Bug Reports or Feature Requests
+[github.com/phroun/pawscript/issues](https://github.com/phroun/pawscript/issues)
 
-# Syntax
+## Support the Project
+[ko-fi.com/jeffday](https://ko-fi.com/F2F61JR2B4)
+
+## Syntax
 
 [[Comments]], [[Chaining Operators]], [[Statements]], [[Storage Operators]] ([[Value Operator]], [[Assignment Operator]], [[Accessors]]), [[Unpacking]]
 
-# Super Commands
+## Super Commands
 
 [[IMPORT]], [[REMOVE]], [[LIBRARY]], [[MODULE]], [[EXPORT]]
 
-# Library
+## Library
 
 ### Decisions & Flow Control — cmp::, core::, flow::, macros::
 
@@ -73,11 +78,3 @@ See the sidebar.
 
   [[debug::]] [[bubble_dump]], [[bubble_orphans_dump]], [[debug_logging]], [[env_dump]],
     [[error_logging]], [[lib_dump]], [[log_print]], [[mem_stats]]
-
-
-
-# Submit Bug Reports or Feature Requests
-[github.com/phroun/pawscript/issues](https://github.com/phroun/pawscript/issues)
-
-# Support the Project
-[ko-fi.com/jeffday](https://ko-fi.com/F2F61JR2B4)
