@@ -7,7 +7,11 @@
 |------------|-----------------------------------|----------------|
 | assignment | **Direct [[Assignment]]**             | `name: "Shelly"`   |
 | invocation | **Direct [[Invocation]]**             | `echo "Her name is", ~name` |
-| implied set_result | **Set [[Result\|Formal Result]] to Retrieved Value** | `~x`     |
+| implied set_result | **Set [[Result\|Formal Result]] ```\
+hello \
+world\
+```\
+to Retrieved Value** | `~x`     |
 
 ## Possible Types of Statements - All Forms
 
