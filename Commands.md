@@ -22,6 +22,6 @@ You can turn a command into a value with the [[commandref]] command.  It can the
 
 PawScript comes with around 140 built-in commands divided into 17 [[Library Modules]].
 
-### Provided by Host Application
+### Commands Provided by Host Application
 
 A host application that embeds PawScript may register its own functions to turn them into PawScript commands.
