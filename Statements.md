@@ -35,6 +35,7 @@
 
 | Example | Reality | Reason |
 |---------|---------|--------|
+| | | |
 | if {eq ~x, 0} then echo "Zero" | Two Statements | Then is normalized to "&": |
 | | | if {eq ~x, 0} |
 | | | & echo "Zero" |
