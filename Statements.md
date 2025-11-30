@@ -36,9 +36,10 @@
 | Example | Reality | Reason |
 |---------|---------|--------|
 | | | |
-| if {eq ~x, 0} then echo "Zero" | Two Statements | Then is normalized to "&": |
+| if {eq ~x, 0} then echo "Zero" else ret | Three Statements | Then is normalized to "&": |
 | | | if {eq ~x, 0} |
 | | | & echo "Zero" |
+| | | \| ret |
 | | | |
 | x: {add 1, 4} => y | Two Statements | The "=>" operator here is shorthand for: |
 | | | x: {add 1, 4}   |
