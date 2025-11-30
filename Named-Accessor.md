@@ -8,4 +8,4 @@ print ~student.name
 ```
 
 -----
-See also: [[Indexed Accessor[[
+See also: [[Indexed Accessor]]
