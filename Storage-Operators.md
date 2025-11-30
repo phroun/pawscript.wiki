@@ -12,6 +12,7 @@ x: 3
 See also: [[Unpacking]]
 
 
+-----
 ## Retrieve (~)
 
 ```
@@ -20,6 +21,8 @@ print ~x
 ----
 See also: [[String Interpolation]]
 
+
+-----
 ## Existence (?)
 
 ```
@@ -28,6 +31,8 @@ if ?x then "It exists!"
 ----
 See also: [[String Interpolation]]
 
+
+-----
 ## Indexed Accessor (space)
 
 > Space only qualifies as the indexed accessor when it follows a [[list (type)]] or [[structarray (type)]] value.  For its meaning in other situations, see [[Unit Combination]].
