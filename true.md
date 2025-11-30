@@ -1,3 +1,7 @@
+### PawScript Language Manual
+
+# true
+
 ### As a Command
 
 The `true` command simply sets [[Success Status]] for the currently executing macro.
