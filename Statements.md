@@ -35,9 +35,14 @@
 
 | Example | Reality | Reason |
 |---------|---------|--------|
-| if {eq ~x, 0} then echo "Zero" | Two Statements | then is normalized to "&" |
-| x: {add 1, 4} => y | Two Statements | The "=>" operator here is shorthand for: ```
-| | | x: {add 1, 4};  y: {get_result} |
-``` |
+| if {eq ~x, 0} then echo "Zero" | Two Statements | Then is normalized to "&": |
+| | | if {eq ~x, 0} |
+| | | & echo "Zero" |
+| | | |
+| x: {add 1, 4} => y | Two Statements | The "=>" operator here is shorthand for: |
+| | | x: {add 1, 4}   |
+| | | y: {get_result} |
+| | | |
 | {add 1, 4} ~> mul 5 | Two statements | The "~>" operator here is shorthand for: | 
-| | | add 1, 4;  mul {get_result}, 5 |
+| | | add 1, 4        |
+| | | mul {get_result}, 5 |
