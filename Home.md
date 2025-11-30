@@ -15,7 +15,7 @@ See the sidebar.
 
   [[flow::]] [[for]], [[while]]
 
-  [[macros::]] call, command_ref, macro, macro_clear, macro_delete, macro_list
+  [[macros::]] [[call]], [[command_ref]], [[macro]], [[macro_clear]], [[macro_delete]], [[macro_list]]
 
 ### System & IO — system::, io::, time::, files::
 
@@ -23,9 +23,9 @@ See the sidebar.
     [[clear]], [[color]], [[cursor]], [[echo]], [[ord]], [[print]], [[read]], [[read_bytes]], [[rune]], [[write]],
     [[write_bytes]]
 
-  os:: #args, argc, argv, exec
+  [[os::]] [[#args]], [[argc]], [[argv]], [[exec]]
 
-  time:: datetime, microtime, msleep
+  [[time::]] [[datetime]], [[microtime]], [[msleep]]
 
   [[files::]] [[abs_path]], [[base_name]], [[close]], [[dir_name]], [[file]], [[file_exists]], [[file_ext]],
     [[file_info]], [[flush]], [[join_path]], [[list_dir]], [[mkdir]], [[rm]], [[rmdir]], [[seek]], [[tell]],
@@ -55,12 +55,12 @@ See the sidebar.
 
 ### Data & Types — 
 
-  strlist:: append, bytes, compact, concat, contains, ends_with, index, join,
-    keys, lower, match, prepend, regex_find, regex_replace, repeat, replace,
-    slice, sort, split, starts_with, struct, struct_def, trim, trim_end,
-    trim_start, upper
+  [[strlist::]] [[append]], [[bytes]], [[compact]], [[concat]], [[contains]], [[ends_with]], [[index]], [[join]],
+    [[keys]], [[lower]], [[match]], [[prepend]], [[regex_find]], [[regex_replace]], [[repeat]], [[replace]],
+    [[slice]], [[sort]], [[split]], [[starts_with]], [[struct]], [[struct_def]], [[trim]], [[trim_end]],
+    [[trim_start]], [[upper]]
 
-  types:: block, bool, float, infer, len, list, number, string, symbol, type
+  [[types::]] [[block]], [[bool]], [[float]], [[infer]], [[len]], [[list]], [[number]], [[string]], [[symbol]], [[type]]
 
 ### Debugging — debug::
 
