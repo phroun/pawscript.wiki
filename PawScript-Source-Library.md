@@ -3,7 +3,7 @@
 
 > A **Source Library** is a library written in PawScript, containing [[EXPORT]]s in one or more [[MODULE]] namespaces, that can be [[include]]d by another [[PawScript Program]] or **Source Library**.
 
-#### Example: (*example.lib.paw*)
+#### Example: (*"example.lib.paw"*)
 
 ```rpy example.lib.paw
 MODULE example
