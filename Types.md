@@ -21,5 +21,3 @@
 | [[channel (type)]] | A communication channel, to the host environment, between fibers, etc. |
 | [[file (type)]] | A reference to a random access read/write entity, typically a disk file |
 | [[fiber (type)]] | A reference to a light-weight thread, used for for parallel processing |
-
-See also: [[Complex Types]]
