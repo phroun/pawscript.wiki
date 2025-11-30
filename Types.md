@@ -1,4 +1,5 @@
 # Primitive Types
+> These types are generally passed [[by value]], and are easily [[serialized]].
 
 | Type Name | Example Values |
 | ---- | ---- |
@@ -8,17 +9,19 @@
 | [[int (type)]] | -20, -5, 2, 10489 |
 | [[float (type)]] | -2.0, 0.325, 9204.4 |
 | [[token (type)]] | A token to resume a coroutine or generator |
+| [[symbol (type)]] | red, orange, name |
 
 # Maybe Stored Types
+> These types, depending on the size of their content, may be passed [[by reference]] as an efficiency optimization, but since they are immutable, the difference in PawScript is minimal, and only important for understanding optimization. They all contain values that are easily [[serialized]].
 
 | Type | Example Values |
 | ---- | ---- |
-| [[symbol (type)]] | red, orange, name |
 | [[string (type)]] | "Alice", "curiouser, and curiouser" |
 | [[block (type)]] | (echo "Hello"; beep) |
 | [[bytes (type)]] | A chunk of bytes containing binary data |
 
 # Complex Types
+> These types have metadata or context attached to them, and are not easily serializable.  Lists may or may not be serializable, depending on if they contain values of any non-serializable type within them.
 
 | Type Name | Description |
 | ---- | ---- |
