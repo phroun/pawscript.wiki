@@ -6,3 +6,6 @@
 ```
 print ~myArr 3
 ```
+
+----
+See also: [[Named Accessor]]
