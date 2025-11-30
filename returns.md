@@ -1,6 +1,6 @@
 # Formal Result
 
-When we use **returns** in this documentation, we are referring to the concept of a Formal Result.
+When we use the term **returns** in this documentation, we are referring to the concept of a Formal Result.
 
 This can be a value coming back...
 
