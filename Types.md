@@ -21,7 +21,7 @@
 | [[bytes (type)]] | A chunk of bytes containing binary data |
 
 # Complex Types
-> These types have metadata or context attached to them, and are not easily serializable.  Lists may or may not be serializable, depending on if they contain values of any non-serializable type within them.
+> These types have metadata or context attached to them, and are not easily serializable.  Lists, in particular, may or may not be serializable, depending on if any of the values they contain are of non-serializable types.
 
 | Type Name | Description |
 | ---- | ---- |
