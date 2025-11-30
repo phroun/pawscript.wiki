@@ -5,14 +5,16 @@
 ## Block Comments
 
 ```pawscript
-#( There are also multi-line comments
+#( PawScript supports multi-line comments
    which can be safely nested.
 
    #(
       The parser tracks the comment level.
       And will not consider real code again
-      unil the outermost comment is closed.
+      until the outermost comment is closed.
    )#
+
+  This is still within the outer comment.
 
 )#
 
