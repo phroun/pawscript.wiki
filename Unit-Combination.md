@@ -8,11 +8,11 @@ Before we describe the Unit Combination rules, we need to define the different t
 | Unit Type | Description |
 |-----------|-------------|
 | None | This is the starting unit, before anything else is encountered |
-| String | Literal like `"Quoted"` or [[string (type)]] Value |
-| Number | Literal like `4.2` or [[int (type)]] or [[float (type)]] Value |
-| Symbol | Literal like `order` or [[symbol (type)]] Value |
 | Nil | Literal like `nil` or [[nil (type)]] Value |
 | Bool | Literal like `true` or [[bool (type)]] Value |
+| Symbol | Literal like `order` or [[symbol (type)]] Value |
+| Number | Literal like `4.2` or [[int (type)]] or [[float (type)]] Value |
+| String | Literal like `"Quoted"` or [[string (type)]] Value |
 | Paren | Literal like `(item)` or [[block (type)]] Value |
 | Complex with Accessor | [[list (type)]], [[struct (type)]], [[structarray (type]]] |
 | Complex Other | [[channel (type)]], [[macro (type)]], etc... |
