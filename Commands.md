@@ -1,3 +1,6 @@
+### PawScript Language Manual
+# Commands
+
 ## As a Statement
 
 ### Commands and Arguments
