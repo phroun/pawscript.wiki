@@ -8,7 +8,7 @@
 
 > The Statement Separator goes between two statements that are intended to be executed sequentially.
 
-The simplest chaining operator is semicolon:
+The simplest chaining operator is [[semicolon]]:
 
 ```bash
 a; b; c
@@ -16,7 +16,7 @@ a; b; c
 
 It simply means one statement happens after the other.
 
-When statements are on lines by themselves, there is no need for the semicolon, but they still happen one after another:
+When [[statements]] are on lines by themselves, there is no need for the semicolon, but they still happen one after another:
 
 ```js
 a
@@ -26,7 +26,7 @@ c
 
 ## Success Chaining Operators
 
-> Success Chaining Operators are divisions between multiple statements that determine whether the next statement runs based upon the [[Success Status]] of the previous statement.
+> Success Chaining Operators are divisions between multiple [[statements]] that determine whether the next statement runs based upon the [[Success Status]] of the previous statement.
 
 ### Dependent on Success — (&) Ampersand
 
@@ -37,9 +37,9 @@ In other words, the following statement happens only after a [[Success Status]].
 a & b     # "b" only happens if operation "a" succeeded
 ```
 
-If newlines and ampersand are present in any combination, the ampersand takes precedent.
+If [[newline]]s and [[ampersand]] are present in any combination, the ampersand takes precedent.
 
-The reserved word `then` can also be used in place of the ampersand.
+The reserved word `[[then]]` can also be used in place of the ampersand.
 
 ```ada
 a then b
@@ -47,14 +47,14 @@ a then b
 
 ### Dependent on Failure — (|) Vertical Bar
 
-> A vertical bar (also known as pipe) causes the following statement to be skipped if the prior executed statement had a [[Success Status]].
+> A [[vertical bar]] (also known as [[pipe]]) causes the following statement to be skipped if the prior executed statement had a [[Success Status]].
 In other words, the following statement happens only after a [[Failure Status]].
 
 ```bash
 a | b     # "b" only happens if operation "a" failed
 ```
 
-The reserved word `else` can also be used in place of the vertical bar.
+The reserved word `[[else]]` can also be used in place of the vertical bar.
 
 ```ada
 a else b
