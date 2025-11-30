@@ -4,7 +4,7 @@
 
 If only a single argument is given, and it is a list, the members of the top level of the list are used for this comparison.
 
-```paw
+```rust
 
 if {eq 5, ~x, ~y}
 then (
