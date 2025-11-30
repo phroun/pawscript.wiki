@@ -1,6 +1,5 @@
-<img src="https://github.com/phroun/pawscript/wiki/images/PawScript-Dark.jpg" align="right" width="100" alt="PawScript Logo, kitten says pause" />
-
 # Documentation
+<img src="https://github.com/phroun/pawscript/wiki/images/PawScript-Dark.jpg" align="right" width="200" style="float: right;" alt="PawScript Logo, kitten says pause" />
 
 See the sidebar.
 
