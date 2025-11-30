@@ -8,6 +8,6 @@ This can be a value coming back...
 - from a [[macro]] call,
 - or from a [[brace expression]].
 
-In PawScript, the **Formal Result** of any command or macro call flows forward from one command to the next, where it is available directly via [[{get_result}|get_result]].  If a command does not set its own result, a result can persist for several commands.
+In PawScript, the **Formal Result** returned by any [[command invocation]] or [[macro call]] naturally flows forward from one [[statement]] to the next, where it may be retrieved by using the brace expression [[{get_result}|get_result]].  If a [[statement]] does not set its own result, a single result can persist for several commands.
 
-Whichever result is current at the time when a macro finishes executing its final command becomes the **Formal Result** returned by the Macro.
+Whichever result is current at the time when a macro's final statement has completed becomes the **Formal Result** returned by the Macro.  There are also a few ways for a macro to end early:  [[ret]], which accepts an optional argument to set as the Formal Result, and [[yield]] (See [[Coroutines]].)
