@@ -34,7 +34,7 @@ c
 In other words, the following statement happens only after a [[Success Status]].
 
 ```bash
-a & b
+a & b     # "b" only happens if operation "a" succeeded
 ```
 
 If newlines and ampersand are present in any combination, the ampersand takes precedent.
@@ -51,7 +51,7 @@ a then b
 In other words, the following statement happens only after a [[Failure Status]].
 
 ```bash
-a | b
+a | b     # "b" only happens if operation "a" failed
 ```
 
 The reserved word `else` can also be used in place of the vertical bar.
