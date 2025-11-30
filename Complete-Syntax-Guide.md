@@ -2,7 +2,7 @@
 2. [[Chaining Operators]]
 3. [[Statements]]
 4. [[Storage Operators]]
-  a. [[Value Operator]]
-  b. [[Assignment Operator]]
+  1. [[Value Operator]]
+  2. [[Assignment Operator]]
      - Unpacking
-  c. [[Accessors]]
+  3. [[Accessors]]
