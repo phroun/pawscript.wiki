@@ -6,21 +6,23 @@
 | Category   | Type                              | Example        |
 |------------|-----------------------------------|----------------|
 | assignment | **Direct Assignment**             | `x: 3`           |
-| assignment | Indirect Assignment               | `{~hasName}: 3`  |
+| assignment* | Indirect Assignment               | `{~hasName}: 3`  |
 | assignment | **Direct Unpacking Assignment**   | `(x, y): ~listVal` |
 | assignment | Indirect Unpacking Assignment     | `~templateList: ~listVal` |
 | implied set_result | **Set Result to Retrieved Value** | `~x`     |
 | implied set_result | **Set Result to Retrieved Value with Accessor** | `~x 2` |
 | block      | Direct Block Execution            | `(echo "Hi"; greet "Alice") a1, a2` |
-| block      | Indirect Block Execution          | `{~blockValue} a1, a2` |
+| block*      | Indirect Block Execution          | `{~blockValue} a1, a2` |
 | invocation | **Direct Command Invocation**     | `echo "Hello", a2` |
 | invocation | **Direct Macro Invocation**       | `greet "Alice", a2` |
-| invocation | Anonymous Macro Invocation        | `{macro (echo "Hello")} a1, a2` |
-| invocation | Indirect Anonymous Invocation     | `{~myMacro} a1, a2` |
+| invocation* | Anonymous Macro Invocation        | `{macro (echo "Hello")} a1, a2` |
+| invocation* | Indirect Anonymous Invocation     | `{~myMacro} a1, a2` |
 
 ## Brace Evaluation Happens First
 
-> Technically, brace expressions are processed first, and simplify down to their replacement value.  Below, we are using all-caps place-holders to demonstrate this.  These all-caps placeholders aren't actual code, but if you imagine the result of the brace expression being in that position, you can see that once processed, these are fundamentally no different from Direct Assignment, Direct Block Execution, and Direct Macro Invocation:
+> Brace expressions are processed first, and simplify down to their replacement value.
+
+Because of this, the four statement types marked with an asterisk in the above table are not technically unique forms.  Below, we are using all-caps place-holders to demonstrate this.  These all-caps placeholders aren't actual code, but if you imagine the result of the brace expression being substituted in at that position, you can see that once they are processed these are fundamentally no different from Direct Assignment, Direct Block Execution, and two instances of Direct Macro/Command Invocation:
 
 | Type       | Before Brace Evaluation | After Brace Evaluation |
 |------------|-------------------------|------------------------|
