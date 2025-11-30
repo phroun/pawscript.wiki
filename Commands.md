@@ -4,9 +4,9 @@
 
 A command [[statement]] consists of a command name, optionally followed by one or more [[comma]] separated [[arguments]].
 
-```sh
+```pov
 
-  commandName argument1, argument2, argument3  # test
+commandName argument1, argument2, argument3
 
 ```
 
