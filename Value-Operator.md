@@ -7,7 +7,7 @@
 print ~x
 ```
 
-The returned value is subject to [[Unit Compositing]], which means if it is a [[list (type))]] or [[structarray (type)]] or [[struct (type]]), you can use [[Accessor Operators]] on the result.
+The returned value is subject to [[Unit Compositing]], which means if it is a [[list (type)]] or [[structarray (type)]] or [[struct (type]]), you can use [[Accessors]] on the result.
 
 -----
 See also: [[String Interpolation]]
