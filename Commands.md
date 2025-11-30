@@ -1,11 +1,13 @@
-# Commands and Arguments
+# As a Statement
 
-A command consists of a command name, optionally followed by one or more comma separated arguments.
+## Commands and Arguments
 
-```pawscript
+A command [[statement]] consists of a command name, optionally followed by one or more [[comma]] separated [[arguments]].
+
+```tcl
 
 commandName argument1, argument2, argument3
 
 ```
 
-Note that there is no comma between the command name and the first argument.
+Note that there is no [[comma]] between the command name and the first argument.
