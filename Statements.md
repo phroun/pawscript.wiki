@@ -5,8 +5,8 @@
 
 | Category   | Type                              | Example        |
 |------------|-----------------------------------|----------------|
-| assignment | **Direct Assignment**             | `name: "Shelly"`   |
-| invocation | **Direct Invocation**             | `echo "Her name is", ~name` |
+| assignment | **Direct [[Assignment]]**             | `name: "Shelly"`   |
+| invocation | **Direct [[Invocation]]**             | `echo "Her name is", ~name` |
 | implied set_result | **Set Result to Retrieved Value** | `~x`     |
 
 ## Possible Types of Statements - All Forms
