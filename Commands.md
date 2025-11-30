@@ -14,7 +14,7 @@ Note that there is no [[comma]] between the command name and the first argument.
 
 ## As a Type Value
 
-You can turn a command into a value with the [[commandref]] command.  It can then be passed as an argument to another macro or command, to be launched later.  This allows for a certain type of [[dynamic dispatch]].
+You can turn a command into a value with the [[command_ref]] command.  It can then be passed as an argument to another macro or command, to be launched later.  This allows for a certain type of [[dynamic dispatch]].
 
 ## Types of Commands
 
