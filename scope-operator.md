@@ -1,7 +1,7 @@
 ### PawScript Language Manual
 # Scope Operator (::)
 
-> The **Scope Operator** is used to separate a [[Library Module]] name from the name of one of its [[items|Library Content]].  In [[super command]] arguments, the Libary it refers to is determined by the definition of the particular super command in question.  In regular code, it refers to the [[Restricted Library]], but may also be used as a prefix to gain access to the [[Inherited Library]] instead, when they differ.
+> The **Scope Operator** is used to separate a [[Library Module]] name from the name of one of its [[items|Library Contents]].  In [[super command]] arguments, the Libary it refers to is determined by the definition of the particular super command in question.  In regular code, it refers to the [[Restricted Library]], but may also be used as a prefix to gain access to the [[Inherited Library]] instead, when they differ.
 
 It is used to [[IMPORT]] specific items:
 ```
