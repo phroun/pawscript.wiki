@@ -3,15 +3,23 @@
 
 | Category   | Type                              | Example        |
 |------------|-----------------------------------|----------------|
-| Assignment | **Direct Assignment**             | x: 3           |
-| Assignment | Indirect Assignment               | {~hasName}: 3  |
-| Assignment | **Direct Unpacking Assignment**   | (x, y): ~listVal |
-| Assignment | Indirect Unpacking Assignment     | ~templateList: ~listVal |
-| Implied set_result | **Set Result to Retrieved Value** | ~x     |
-| Implied set_result | **Set Result to Retrieved Value with Accessor** | ~x 2 |
-| block      | Direct Block Execution            | (echo "Hi"; greet "Alice") a1, a2 |
-| block      | Indirect Block Execution          | {~blockValue} a1, a2 |
-| invocation | **Direct Command Invocation**     | echo "Hello", a2 |
-| invocation | **Direct Macro Invocation**       | greet "Alice", a2 |
-| invocation | Direct Anonymous Macro Invocation | {macro (echo "Hello")} a1, a2 |
-| invocation | Indirect Anonymous Invocation     | {~myMacro} a1, a2 |
+| assignment | **Direct Assignment**             | `x: 3`           |
+| assignment | Indirect Assignment               | `{~hasName}: 3`  |
+| assignment | **Direct Unpacking Assignment**   | `(x, y): ~listVal` |
+| assignment | Indirect Unpacking Assignment     | `~templateList: ~listVal` |
+| implied set_result | **Set Result to Retrieved Value** | `~x`     |
+| implied set_result | **Set Result to Retrieved Value with Accessor** | `~x 2` |
+| block      | Direct Block Execution            | `(echo "Hi"; greet "Alice") a1, a2` |
+| block      | Indirect Block Execution          | `{~blockValue} a1, a2` |
+| invocation | **Direct Command Invocation**     | `echo "Hello", a2` |
+| invocation | **Direct Macro Invocation**       | `greet "Alice", a2` |
+| invocation | Anonymous Macro Invocation        | `{macro (echo "Hello")} a1, a2` |
+| invocation | Indirect Anonymous Invocation     | `{~myMacro} a1, a2` |
+
+Technically, brace expressions are processed first, and boil down to their replacement value.  Below, we are using all-caps place-holders to demonstrate this.  These all-caps placeholders aren't actual code, but if you imagine the result of the brace expression being in that position, you can see that once processed, these are fundamentally no different from Direct Assignment, Direct Block Execution, and Direct Macro Invocation:
+
+| Type | Before Brace Evaluation | After Brace Evaluation |
+| assignment | `{~hasName}: 3`  | "NAME_RESULT": 3 |
+| block      | `{~blockValue} a1, a2` | (BLOCK_RESULT) a1, a2
+| invocation | `{macro (echo "Hello")} a1, a2` | MACRO_OR_CMD_RESULT a1, a2 |
+| invocation | `{~myMacro} a1, a2` | MACRO_OR_CMD_RESULT a1, a2 |
