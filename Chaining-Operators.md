@@ -8,7 +8,7 @@
 
 The simplest chaining operator is semicolon:
 
-```pawscript
+```pov
 a; b; c
 ```
 
@@ -27,7 +27,7 @@ c
 An ampersand causes the following command to be **skipped** if the prior executed command had a [[Failure Status]].
 In other words, the following command happens only after a [[Success Status]].
 
-```pawscript
+```pov
 a & b
 ```
 
@@ -35,7 +35,7 @@ If newlines and ampersand are present in any combination, the ampersand takes pr
 
 The reserved word `then` can also be used in place of the ampersand.
 
-```pawscript
+```pov
 a then b
 ```
 
@@ -44,13 +44,13 @@ a then b
 A vertical bar (also known as pipe) causes the following command to be skipped if the prior executed command had a [[Successful Status]].
 In other words, the following command hapens only after a [[Failure Status]].
 
-```pawscript
+```pov
 a | b
 ```
 
 The reserved word `else` can also be used in place of the vertical bar.
 
-```pawscript
+```pov
 a else b
 ```
 
