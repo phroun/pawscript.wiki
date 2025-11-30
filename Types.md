@@ -1,15 +1,23 @@
+# Primitive Types
+
 | Type Name | Example Values |
 | ---- | ---- |
 | [[undefined (type)]] | undefined |
 | [[nil (type)]] | nil |
 | [[bool (type)]] | false, true |
-| [[symbol (type)]] | red, orange, name |
 | [[int (type)]] | -20, -5, 2, 10489 |
 | [[float (type)]] | -2.0, 0.325, 9204.4 |
+| [[token (type)]] | A token to resume a coroutine or generator |
+
+# Maybe Stored Types
+
+| ---- | ---- |
+| [[symbol (type)]] | red, orange, name |
 | [[string (type)]] | "Alice", "curiouser, and curiouser" |
 | [[block (type)]] | (echo "Hello"; beep) |
-| [[bytes (type)]] | |
-| [[token (type)]] | A token to resume a coroutine or generator |
+| [[bytes (type)]] | A chunk of bytes containing binary data |
+
+# Complex Types
 
 | Type Name | Description |
 | ---- | ---- |
