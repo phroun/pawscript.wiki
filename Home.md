@@ -4,6 +4,10 @@ Welcome to the pawscript wiki!
 
 See the sidebar.
 
+# Super Commands
+
+[[LIBRARY]], [[IMPORT]], [[REMOVE]], [[MODULE]], [[EXPORT]]
+
 # Library
 
 ### Decisions & Flow Control — cmp::, core::, flow::, macros::
