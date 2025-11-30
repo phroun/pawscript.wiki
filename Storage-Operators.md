@@ -8,7 +8,6 @@
 ```
 x: 3
 ```
-------
 See also: [[Unpacking]]
 
 
@@ -18,7 +17,6 @@ See also: [[Unpacking]]
 ```
 print ~x
 ```
-----
 See also: [[String Interpolation]]
 
 
@@ -28,7 +26,6 @@ See also: [[String Interpolation]]
 ```
 if ?x then "It exists!"
 ```
-----
 See also: [[String Interpolation]]
 
 
