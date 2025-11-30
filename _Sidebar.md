@@ -8,7 +8,7 @@
 
 [[Storage Operators]]
 
-[[Statements]] ([[Commands]], [[Macros]])
+[[Statements]] ([[Assignment]], [[Invocation]])
 
 ### Types
 
