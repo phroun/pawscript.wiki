@@ -19,7 +19,6 @@ print ~x
 ```
 ----
 See also: [[String Interpolation]]
-----
 
 ## Existence (?)
 
@@ -28,7 +27,6 @@ if ?x then "It exists!"
 ```
 ----
 See also: [[String Interpolation]]
-----
 
 ## Indexed Accessor (space)
 
