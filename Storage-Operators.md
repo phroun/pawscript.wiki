@@ -3,6 +3,7 @@
 ```
 x: 3
 ```
+See [[Assignment]] or [[Named Arguments]]
 
 # Retrieve (~)
 
