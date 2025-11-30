@@ -11,4 +11,4 @@
 | Objects | See [[objects]] |
 
 -----
-See Also: [[super commands]]
+See Also: [[LIBRARY]]
