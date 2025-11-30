@@ -2,10 +2,10 @@
 
 When we use the term **returns** in this documentation, we are referring to the concept of a Formal Result.
 
-This can be a value coming back...
+This will originate as a value coming back from...
 
-- from a [[command]],
-- from a [[macro]] call,
+- a [[command]],
+- a [[macro]] call,
 - or from a [[brace expression]].
 
 In PawScript, the **Formal Result** returned by any [[command invocation]] or [[macro call]] naturally flows forward from one [[statement]] to the next, where it may be retrieved by using the brace expression [[{get_result}|get_result]].  If a [[statement]] does not set its own result, a single result can persist for several commands.
