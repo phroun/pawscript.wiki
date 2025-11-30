@@ -1,4 +1,4 @@
-![PawScript Logo, kitten says pause](/images/PawScript-Black.jpg)
+<img src="https://github.com/phroun/pawscript/wiki/images/PawScript-Dark.jpg" width="100" alt="PawScript Logo, kitten says pause" />
 
 Welcome to the pawscript wiki!
 
