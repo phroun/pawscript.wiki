@@ -2,6 +2,8 @@
 
 ### Syntax
 
+[[Complete Syntax Guide]]
+
 [[Comments]]
 
 [[Chaining Operators]]
