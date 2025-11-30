@@ -7,3 +7,6 @@ To make a new `bool` variable, you can assign either of the two possible bool va
 x: true
 
 ```
+
+-----
+See Also: [[if]], [[cmp::]]
