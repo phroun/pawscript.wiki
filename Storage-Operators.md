@@ -3,7 +3,7 @@
 
 ## Store (:)
 
-> The [[colon]] is known as the [[Assignment Operator]].  At the statement position, store does an [[Assignment]], and in an argument position, it creates a [[Named Argument|Named Arguments]].
+> The [[colon]] is known as the [[Assignment Operator]].  At the statement position, it causes an [[Assignment]], and in an argument position, it creates a [[Named Argument|Named Arguments]].
 
 ```
 x: 3
