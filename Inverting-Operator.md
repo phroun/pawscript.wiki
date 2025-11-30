@@ -4,7 +4,7 @@
 
 > The inverting operator (!) can be prefixed before any statement, including before an immediately-executed block, to invert its [[Success Status]] into a [[Failure Status]] or vice-versa.
 
-```pov
+```ada
 
 !eq {get x}, 20  # Will be true if x is NOT equal to 20
 
