@@ -1,6 +1,10 @@
-The inverting operator (!) can be prefixed before any command, or before an immediately-executed block, to invert the [[Success Status]] to [[Failure Status]] or vice-versa.
+### PawScript Language Manual
 
-```pawscript
+# Inverting Operator
+
+> The inverting operator (!) can be prefixed before any statement, including before an immediately-executed block, to invert its [[Success Status]] into a [[Failure Status]] or vice-versa.
+
+```pov
 
 !eq {get x}, 20  # Will be true if x is NOT equal to 20
 
