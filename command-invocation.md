@@ -1,0 +1,1 @@
+This term refers to a specific occurrence of a [[command]] being invoked (executed.)
