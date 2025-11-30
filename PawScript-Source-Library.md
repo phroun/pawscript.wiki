@@ -22,5 +22,5 @@ EXPORT greet
 include (example), "example.lib.paw"
 IMPORT example
 
-example::greet
+greet "Molly"
 ```
