@@ -1,6 +1,6 @@
 | Type Name | Example Values |
 | ---- | ---- |
-| [[type undefined]] | |
+| [[undefined (type)]] | |
 | nil | nil |
 | bool | false, true |
 | symbol | red, orange, name |
