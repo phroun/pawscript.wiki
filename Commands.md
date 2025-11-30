@@ -4,7 +4,7 @@
 
 A command [[statement]] consists of a command name, optionally followed by one or more [[comma]] separated [[arguments]].
 
-```lisp
+```bash
 
   commandName argument1, argument2, argument3
 
