@@ -68,7 +68,7 @@ a else b
 
 ```txt
 add 5, ~x
-~> mul 2   # Add the value of x to 5 then multiply it by 2.
+~> mul 2      # Add the value of x to 5 then multiply it by 2.
 ```
 
 ### Into Final Argument — (~~>) Long Chain
@@ -77,7 +77,7 @@ add 5, ~x
 
 ```txt
 add 5, ~x
-~~> sub 100   # Add the value of x 5o 5 then subtract it from 100.
+~~> sub 100     # Add the value of x 5o 5 then subtract it from 100.
 ```
 
 
