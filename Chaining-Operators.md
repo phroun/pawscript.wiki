@@ -35,7 +35,7 @@ If newlines and ampersand are present in any combination, the ampersand takes pr
 
 The reserved word `then` can also be used in place of the ampersand.
 
-```r
+```rust
 a then b
 ```
 
@@ -50,7 +50,7 @@ a | b
 
 The reserved word `else` can also be used in place of the vertical bar.
 
-```r
+```rust
 a else b
 ```
 
