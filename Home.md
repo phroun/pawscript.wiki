@@ -12,8 +12,6 @@ A modern, application-embeddable scripting language, with multi-threading, co-ro
 
 [ko-fi.com/jeffday](https://ko-fi.com/F2F61JR2B4)
 
-** - - - **
-
 ------
 # Documentation
 
