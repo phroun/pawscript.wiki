@@ -1,5 +1,5 @@
 ### PawScript Language Manual
-# false (value)
+# false
 
 ## As a Command
 
