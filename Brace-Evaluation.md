@@ -15,5 +15,5 @@ macro quickdraw(
 )
 
 greedo {quickdraw "Han"}   # The brace expression happens first
-=> print
+~> print
 ```
