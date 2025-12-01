@@ -25,5 +25,5 @@
     2. [[nil]]
     3. [[true]] and [[false]]
 6. More Advanced Concepts
-    1. Scope Operator (::)
-    2. [[super commands]]
+    1. [[Scope Operator]] (::)
+    2. [[SUPER COMMANDS|super commands]]
