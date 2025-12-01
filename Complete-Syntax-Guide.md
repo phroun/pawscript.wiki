@@ -1,4 +1,4 @@
-<img src="https://github.com/phroun/pawscript/wiki/images/PawScript-Dark.jpg" align="right" width="200" alt="PawScript Logo, kitten says pause" />
+<img src="https://github.com/phroun/pawscript/wiki/images/PawScript-Dark.jpg" align="right" width="400" alt="PawScript Logo, kitten says pause" />
 
 1. [[Comments]]
     1. Block / Mid-Line
