@@ -2,6 +2,8 @@
 
 <img src="https://github.com/phroun/pawscript/wiki/images/PawScript-Dark.jpg" align="left" width="200" alt="PawScript Logo, kitten says pause" />
 
+A modern, application-embeddable scripting language, with multi-threading, co-routines, and a clean scope.
+
 **Submit Bug Reports or Feature Requests**
 
 [github.com/phroun/pawscript/issues](https://github.com/phroun/pawscript/issues)
