@@ -17,7 +17,7 @@ A modern, application-embeddable scripting language, with multi-threading, co-ro
 
 ## Syntax
 
-[[Comments]], [[Chaining Operators]], [[Statements]]
+[[Comments]], [[Chaining Operators]], [[Statements]], [[Brace Evaluation]], [[String Interpolation]]
 
 [[Storage Operators]] ([[Assignment Operator]], [[Value Operator]], [[Indexed Accessor]], [[Named Accessor]]), [[Unpacking]]
 
