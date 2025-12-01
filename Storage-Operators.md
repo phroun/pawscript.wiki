@@ -24,6 +24,7 @@ See also: [[String Interpolation]]
 
 -----
 ## Existence (?)
+> Also known as the [[Existence Operator]].
 
 ```
 if ?x then "It exists!"
