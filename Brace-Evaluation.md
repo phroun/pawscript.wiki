@@ -11,7 +11,7 @@ macro greedo(
 )
 
 macro quickdraw(
-   # echo "$1 shot first."
+   echo "$1 shot first."
    ret {upper $1}          # The brace expression happens before the ret
 )
 
