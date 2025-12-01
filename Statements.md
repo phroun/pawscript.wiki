@@ -45,6 +45,8 @@ Because of this, the four statement types marked with an asterisk in the above t
 
 > Beware of illusions, the following may appear at a glance to be one complex statement, but are actually not:
 
+See also: [[Chaining Operators]]
+
 | Example | Reality | Reason |
 |---------|---------|--------|
 | | | |
