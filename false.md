@@ -1,3 +1,6 @@
+### PawScript Language Manual
+# false (value)
+
 ## As a Command
 
 The `false` command simply sets [[Failure Status]] for the currently executing macro.
