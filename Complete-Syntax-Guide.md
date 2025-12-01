@@ -21,9 +21,9 @@
     3. [[Indexed Accessor]] (space)
     4. [[Named Accessor]] (.)
 5. Special Keywords
-    3. [[undefined]]
-    1. [[nil]]
-    2. [[true]] and [[false]]
+    1. [[undefined]]
+    2. [[nil]]
+    3. [[true]] and [[false]]
 6. More Advanced Concepts
     1. Scope Operator (::)
     2. [[super commands]]
