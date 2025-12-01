@@ -26,4 +26,4 @@
     3. [[true]] and [[false]]
 6. More Advanced Concepts
     1. [[Scope Operator]] (::)
-    2. [[SUPER COMMANDS|super commands]]
+    2. [[SUPER COMMANDS|super command]]
