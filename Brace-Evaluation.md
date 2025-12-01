@@ -7,10 +7,11 @@
 ```rpy
 macro greedo(
    echo "Mamoo lu!"
+   ret $1
 )
 
 macro quickdraw(
-   echo "$1 shot first."
+   # echo "$1 shot first."
    ret {upper $1}          # The brace expression happens before the ret
 )
 
