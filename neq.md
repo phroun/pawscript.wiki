@@ -1,4 +1,5 @@
-# cmp::neq
+### PawScript Standard Library
+# cmp::neq — Not Equal
 
 > Triggers [[Failure Status]] and **[[returns]]** [[false|false (value)]] if all arguments are equal, otherwise [[Success Status]] and **[[returns]]** [[true|true (value)]].
 
